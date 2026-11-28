@@ -47,10 +47,10 @@
   }
  },
  "insider/ntoskrnl.exe": {
-  "known": 451,
-  "downloadable": 451,
+  "known": 454,
+  "downloadable": 454,
   "channels": {
-   "builds": 451
+   "builds": 454
   }
  }
 }
