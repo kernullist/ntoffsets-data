@@ -47,10 +47,10 @@
   }
  },
  "insider/ntoskrnl.exe": {
-  "known": 438,
-  "downloadable": 438,
+  "known": 443,
+  "downloadable": 443,
   "channels": {
-   "builds": 438
+   "builds": 443
   }
  }
 }
