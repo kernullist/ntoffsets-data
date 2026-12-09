@@ -53,6 +53,15 @@
   ],
   "machine": "arm64"
  },
+ "054d85b250ae97f72b5cf2868d8e0d254b88545ec434bd3a9223c70577b15ba8": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "x86"
+ },
  "05a44706d834cac6b10cecbdf5b80edd096abf05f0f7d1991971f6a4d718e804": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
@@ -293,6 +302,15 @@
   "version": null,
   "channel": [
    "20H2"
+  ],
+  "machine": "arm64"
+ },
+ "24efd3f5c542206c2c437724b5183e1a615936c2583d699a3bf08e2c77392517": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
   ],
   "machine": "arm64"
  },
@@ -647,12 +665,30 @@
   ],
   "machine": "amd64"
  },
+ "64630d60daf40cdabe2a959795d75d053c1690d41ab59b53a163802a3dc969d9": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "x86"
+ },
  "652557b0a7d3f76e56a186fd0b6c864bc338c5c647c09be3f30cafcca4a96147": {
   "reason": "binary_404",
   "dataset": "ga/ntoskrnl.exe",
   "version": "10.0.19041.488",
   "channel": [
    "2004"
+  ],
+  "machine": "amd64"
+ },
+ "663dc29df521296e8df057db1872cee3f64f4b5d81ac365f7bfa93f407d9b991": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
   ],
   "machine": "amd64"
  },
@@ -835,6 +871,15 @@
    "builds"
   ],
   "machine": "amd64"
+ },
+ "7aab4dafa7af42ef828d3c7e6bd4e05a74c04c58f19c7a7adc54b9ecc85d0399": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "arm64"
  },
  "7ada4ce3b32534111206d8d329e0238075b970c9139bdc4223a6836acb1e5d11": {
   "reason": "binary_404",
@@ -1187,6 +1232,24 @@
   ],
   "machine": "amd64"
  },
+ "a22659bdbfbb08a46c4cf18d12b9a86f1bf259a6fe968beda9a15567639aa9a9": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "amd64"
+ },
+ "a2b586a69ad4e1ab99302bcc90fc7380c9b9b9804cf3dde06cbd657f0ac993de": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "x86"
+ },
  "a4156d099bb3b715b2a9e8b2029e1de04524c06aed5153d590de3564cd7c01c8": {
   "reason": "binary_404",
   "dataset": "arm64/ntoskrnl.exe",
@@ -1403,6 +1466,15 @@
   ],
   "machine": "arm64"
  },
+ "c1ef60945ffc93107e3daa2eab6d345e9c16623fa823990dc71e60f1b056707b": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "arm64"
+ },
  "c225692c96a33e22fe7d5741ac7f588c2ee43ebcc8b4e2fc007d1ebfab21b320": {
   "reason": "binary_404",
   "dataset": "arm64/ntoskrnl.exe",
@@ -1438,6 +1510,15 @@
    "11-21H2"
   ],
   "machine": "amd64"
+ },
+ "c68459f29fcacb88b542f2c11abca5929479a1abc1dc5f9914b7f755bf9623fb": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": null,
+  "channel": [
+   "builds"
+  ],
+  "machine": "arm64"
  },
  "c815273dfb6d4ad1dd67060d76db0ff4d65eff726e0e2178aff11f9ac00c31ca": {
   "reason": "binary_404",
