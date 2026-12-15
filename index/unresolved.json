@@ -452,7 +452,7 @@
  "4188f38841788661938769b7b317716566bfbf9224efc0da960fb31524e608f8": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
-  "version": null,
+  "version": "10.0.29716.1013",
   "channel": [
    "builds"
   ],
