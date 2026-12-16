@@ -1,0 +1,1 @@
+{"name":"_MI_RANGE_TABLE","kind":"enum","size":4,"constants":[{"name":"MiNumaRangeTable","value":0},{"name":"MiChannelRangeTable","value":1},{"name":"MiRangeTableMaximum","value":2}]}
