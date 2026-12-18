@@ -116,6 +116,15 @@
   ],
   "machine": "arm64"
  },
+ "0ffa17307742d719da6c0447fd93e145ee679ccad3eab82d123a4dedecffdcc5": {
+  "reason": "binary_404",
+  "dataset": "insider/ntoskrnl.exe",
+  "version": "10.0.26100.10280",
+  "channel": [
+   "builds"
+  ],
+  "machine": "arm64"
+ },
  "10f4f1fff33319f8ab2644cc0f5bc14882fe85f15539b9cc4bf4036a76f6d2bd": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
