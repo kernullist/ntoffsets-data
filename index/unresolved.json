@@ -488,7 +488,7 @@
  "444f994c94e8d1712580ebc475f6dda5f294e91d3a6dd2e0af1bdef8f9c12394": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
-  "version": null,
+  "version": "10.0.28000.2546",
   "channel": [
    "builds"
   ],
@@ -695,7 +695,7 @@
  "6bf128ae4f5759553adf43520bdb723bed49348f9ff18c4308c02bce73fedf90": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
-  "version": null,
+  "version": "10.0.28000.2704",
   "channel": [
    "builds"
   ],
@@ -1541,7 +1541,7 @@
  "d2b452cafe6e6be3fccf1a00632f9296691b4586b3b4589e49c4497a71c6c17d": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
-  "version": null,
+  "version": "10.0.26100.10066",
   "channel": [
    "builds"
   ],
@@ -1649,7 +1649,7 @@
  "de30c20bc99d8e2e2398aa40c3594aedfeed4ea809f073944a7bd7d4a2b7f17d": {
   "reason": "binary_404",
   "dataset": "insider/ntoskrnl.exe",
-  "version": null,
+  "version": "10.0.26100.10066",
   "channel": [
    "builds"
   ],
